@@ -14,7 +14,7 @@
 | `fonts/Inter-latin-variable.woff2` |    48256 B |
 | `fonts/LICENSE-CommitMono.txt` |     4389 B |
 | `fonts/LICENSE-Inter.txt` |     4477 B |
-| `index.html` |    52802 B |
+| `index.html` |    53522 B |
 | `issue/COMMENT-3426.md` |     2740 B |
 | `issue/FINAL-ISSUE-BODY.md` |     3395 B |
 | `issue/FINAL-ISSUE-TITLE.txt` |       57 B |
